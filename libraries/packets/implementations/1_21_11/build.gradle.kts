@@ -6,6 +6,10 @@ plugins {
 paperweight.reobfArtifactConfiguration = io.papermc.paperweight.userdev.ReobfArtifactConfiguration.MOJANG_PRODUCTION
 
 dependencies {
+    constraints {
+        implementation("net.kyori:adventure-text-serializer-ansi:4.26.1")
+    }
+
     paperweight.paperDevBundle("1.21.11-R0.1-SNAPSHOT")
     compileOnly(project(":libraries:packets:packets-api"))
 
